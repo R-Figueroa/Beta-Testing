@@ -8,7 +8,7 @@ Apps that are ready to try. Open a link on your phone or computer. You don't nee
 
 ## Test Yotro
 
-1. Answer about 20 questions to get your type, and about 60 to unlock match scores.
+1. Answer about 20 questions to get your type, and about 40 to unlock every match score.
 2. Open **Friends**, copy your message, and send it to someone.
 3. Open **More**, then **Beta feedback**. Copy the report and send it to the person who invited you.
 
