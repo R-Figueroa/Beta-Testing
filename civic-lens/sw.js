@@ -1,6 +1,6 @@
 // Network first, so testers always get the newest version. The saved copy is for offline use.
-const CACHE = 'civic-lens-1';
-const FILES = ['./', 'content.js', 'icons.js', 'app.js', 'style.css', 'manifest.webmanifest', 'icons/icon-192.png',
+const CACHE = 'civic-lens-2';
+const FILES = ['./', 'content.js', 'icons.js', 'states.js', 'app.js', 'style.css', 'manifest.webmanifest', 'icons/icon-192.png',
   'fonts/fraunces-latin-wght-normal.woff2', 'fonts/fraunces-latin-wght-italic.woff2', 'fonts/inter-latin-wght-normal.woff2'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(

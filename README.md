@@ -5,7 +5,7 @@ Apps that are ready to try. Open a link on your phone or computer. You don't nee
 | App | What it is | Try it |
 | --- | --- | --- |
 | Yotro | Pick a side, find your type, see how well you match, and meet your nemesis. In English, Spanish, and French. | [Open Yotro](https://r-figueroa.github.io/Beta-Testing/yotro/) |
-| Civic Lens | Your constitutional rights in plain English, with real Supreme Court cases and links to official sources. Early draft, written by AI and not yet reviewed by a lawyer. | [Open Civic Lens](https://r-figueroa.github.io/Beta-Testing/civic-lens/) |
+| Civic Lens | Your constitutional rights in plain English, plus a side-by-side look at Florida and Colorado laws, with links to official sources. Early draft, written by AI and not yet reviewed by a lawyer. | [Open Civic Lens](https://r-figueroa.github.io/Beta-Testing/civic-lens/) |
 
 ## Test Yotro
 
@@ -20,8 +20,9 @@ Your answers stay in your browser unless you share them. Please don't post repor
 ## Test Civic Lens
 
 1. Open two or three topics and answer the true or false question on each one.
-2. If something looks wrong, confusing, or unfair to one side, select **Flag this page**.
-3. Open **Feedback**, answer the questions, and send the report to the person who invited you.
+2. Open **States** and compare Florida with Colorado.
+3. If something looks wrong, confusing, or unfair to one side, flag it.
+4. Open **Feedback**, answer the questions, and send the report to the person who invited you.
 
 Civic Lens is general information, not legal advice. It isn't part of any government agency. Your answers stay in your browser unless you share them.
 
